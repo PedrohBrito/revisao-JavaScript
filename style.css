@@ -1,0 +1,74 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Fundo roxo */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#valor-contador {
+    font-size: 5rem;
+    font-weight: bold;
+    color: #2d3436;
+    display: block;
+    margin: 10px 0 30px 0;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.btn-clicar {
+    background-color: #6c5ce7;
+}
+
+.btn-clicar:hover {
+    background-color: #5849c2;
+}
+
+.btn-zerar {
+    background-color: #ff7675;
+}
+
+.btn-zerar:hover {
+    background-color: #d63031;
+}
